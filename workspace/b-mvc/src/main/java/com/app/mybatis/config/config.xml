@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE configuration PUBLIC "-//mybatis.org//DTD Config 3.0//EN" "https://mybatis.org/dtd/mybatis-3-config.dtd">
+
+<configuration>
+	<settings>
+		<setting name="mapUnderscoreToCamelCase" value="true"/>
+		<!-- 카멜표기법을 쓰겠다는 줄 -->
+	</settings>
+	
+	<environments default="mysql">
+		<environment id="mysql">
+			<transactionManager type="JDBC"/>
+			<dataSource type="POOLED">
+				<property name="driver" value="com.mysql.cj.jdbc.Driver"/>
+				<property name="url" value="jdbc:mysql://localhost:3306/jsp?useSSL=false&amp;serverTimezone=Asia/Seoul"/>
+				<property name="username" value="dbms"/>
+				<property name="password" value="1234"/>
+			</dataSource>
+		</environment>
+	</environments>
+	<!-- 마이베터스와 mysql을 연결하는 설정? -->
+	
+	<mappers>
+		<mapper resource="com/app/mybatis/mapper/memberMapper.xml"/>
+		<!-- 메퍼.xml파일이랑 연결? db에서받아온 정보를 보낸다 ? -->
+	</mappers>
+	
+</configuration>

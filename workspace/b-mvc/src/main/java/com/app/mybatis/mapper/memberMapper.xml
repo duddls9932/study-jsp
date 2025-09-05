@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="member">
+	<insert id="insert" parameterType="com.app.domain.member.vo.MemberVO">
+		insert into tbl_member(member_email, member_password, member_name, member_age, member_gender)
+		values (#{memberEmail}, #{memberPassword}, #{memberName}, #{memberAge}, #{memberGender})
+	</insert>
+	 <!-- 디비버에서할 인서트를 자바에서 자동실행하게 해둠? membervo 파일에서 memberVO를 받아서 작동?--> 
+	
+	
+	<select id="selectForLogin" parameterType="com.app.domain.member.vo.MemberVO" resultType="com.app.domain.member.vo.MemberVO">
+		select id, member_email, member_password, member_name, member_age, member_gender
+		from tbl_member
+		where member_email = #{memberEmail} and member_password = #{memberPassword}
+	</select>
+</mapper>

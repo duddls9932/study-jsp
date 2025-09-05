@@ -1,0 +1,64 @@
+jsp(java server page)
+	html을 중심으로 자바와 연동하여 사용하는 웹 언어이다.
+	html 코드 안에 java 코드를 작성할 수 있는 언어이다.
+
+
+JSP(Java Server Page)
+   HTML을 중심으로 자바와 연동하여 사용하는 웹 언어이다.
+   HTML 코드 안에 JAVA 코드를 작성할 수 있는 언어이다.
+
+서버
+   사용자의 요청에 맞는 서비스를 제공해주는 것
+
+   - 요청(request) :   클라이언트 --> 서버
+   - 응답(response):   서버 --> 클라이언트
+
+웹 서버(http) - Apache
+   사용자의 요청이 정적 데이터인지 동적 데이터인지 판단한다.
+   정적 데이터일 경우 미리 준비한 HTML 문서를 그대로 응답해주며,
+   동적 데이터라면 웹 컨테이너에 요청을 보낸다.
+
+웹 컨테이너(서블릿 컨테이너)
+   동적 데이터일 경우 JSP, 서블릿으로 연산 및 제어 그리고 DB까지 접근한다.
+   DB에 접근하는 연산을 복잡한 연산이라고 하며, 이는 JAVA로 처리한다.
+   동적 데이터가 정제된 데이터(정적 데이터)로 완성되면 이를 웹 서버를 통해 응답해준다.
+
+
+WAS(Web Application Server) - TomCat
+   동적 데이터를 처리할 서블릿을 메모리에 할당하며, web.xml을 참조한 뒤 알맞은 서블릿에 대한 Thread를 생성한다.
+   서블릿 요청과 응답 객체 생성 후 서블릿에 전달하면, 연산 종료 후 메모리에서 해제시킨다.
+
+서블릿(Servlet)
+   JAVA 코드 안에 HTML 코드를 작성할 수 있는 JAVA 프로그램이다.
+   Thread에 의해 서블릿에 있는 service() 메소드가 호출된다.
+   전송 방식에 따라 doGet() 혹은 doPost() 등의 메소드가 호출된다.
+
+
+윈도우가서pre djWJrh 서버검색 서버엔  런타입 아파치톰켓 10.1 
+아파치 어쩌고 2로바꾸기 어플라이 
+
+enco검색
+워크스페이스
+workspace 그밑3개 utf8로 변경
+
+다이나믹 웹 프로젝트 생성
+하단서버스 제외 전부닫기 
+링크클릭해서 아까 등록한 10.1 클릭
+넥스트
+피니시
+더블클릭
+서버모듈 윗아웃 퍼블리싱 클릭
+
+
+프로젝트 a-intro
+
+
+webapp잡고 컨트롤N
+src/main
+com.app.ex
+Ex01
+
+web-inf  ex01.jsp ex01-result.jsp
+web-inf -lib web wml 수정
+man.java  com.app.ex ex01.java ex01result.java 
+
